@@ -17,7 +17,7 @@ const plexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.APP_BASE_URL ?? "https://nvda-tracker.vercel.app"),
+  metadataBase: new URL(process.env.APP_BASE_URL ?? "https://znstock.vercel.app"),
   title: "Stock Tracker",
   description: "ค้นหาและติดตามกราฟหุ้นทุกตัว",
   openGraph: {
