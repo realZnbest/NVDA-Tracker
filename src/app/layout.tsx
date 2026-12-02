@@ -17,8 +17,28 @@ const plexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(process.env.APP_BASE_URL ?? "https://nvda-tracker.vercel.app"),
   title: "Stock Tracker",
   description: "ค้นหาและติดตามกราฟหุ้นทุกตัว",
+  openGraph: {
+    title: "Stock Tracker",
+    description: "ค้นหาและติดตามกราฟหุ้นทุกตัว",
+    siteName: "Stock Tracker",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 2639,
+        height: 1665,
+        alt: "Stock Tracker — ค้นหาและติดตามกราฟหุ้นทุกตัว",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Stock Tracker",
+    description: "ค้นหาและติดตามกราฟหุ้นทุกตัว",
+    images: ["/og-image.png"],
+  },
 };
 
 export default function RootLayout({
